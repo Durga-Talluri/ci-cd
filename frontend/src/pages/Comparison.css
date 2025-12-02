@@ -1,0 +1,188 @@
+.comparison {
+  min-height: calc(100vh - 80px);
+  background-color: #f5f7fa;
+  padding: 2rem;
+}
+
+.comparison-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.comparison h1 {
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.project-selection {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.project-selection h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.project-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.project-checkbox:hover {
+  background-color: #f8f9fa;
+}
+
+.project-checkbox input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.compare-button {
+  background-color: #3498db;
+  color: white;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.compare-button:hover:not(:disabled) {
+  background-color: #2980b9;
+}
+
+.compare-button:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.comparison-results {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-results h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.comparison-item {
+  padding: 1.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.comparison-item h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.comparison-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.comparison-metrics > div {
+  padding: 0.75rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.comparison-trends {
+  margin-top: 2rem;
+}
+
+.comparison-trends h2 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.alerts-summary {
+  margin-top: 0.5rem;
+  color: #e74c3c;
+}
+
+.login-required {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.login-required-content {
+  background: white;
+  padding: 3rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+}
+
+.login-required-content h2 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.login-required-content p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.login-required-content .login-button {
+  background-color: #3498db;
+  color: white;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-required-content .login-button:hover {
+  background-color: #2980b9;
+}
+
+.signup-hint {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #3498db;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  font-size: inherit;
+}
+
+.link-button:hover {
+  color: #2980b9;
+}
+
